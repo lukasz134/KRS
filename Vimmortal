@@ -1,0 +1,587 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 33 | Scripts: 9 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.ScreenGui
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+G2L["1"]["ResetOnSpawn"] = false;
+
+
+-- StarterGui.ScreenGui.MainFrame
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2"]["Size"] = UDim2.new(0, 695, 0, 396);
+G2L["2"]["Position"] = UDim2.new(0.11853, 0, 0.24882, 0);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2"]["Name"] = [[MainFrame]];
+
+
+-- StarterGui.ScreenGui.MainFrame.UIGradient
+G2L["3"] = Instance.new("UIGradient", G2L["2"]);
+G2L["3"]["Rotation"] = -47;
+G2L["3"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(136, 50, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.ScreenGui.MainFrame.Execute
+G2L["4"] = Instance.new("TextButton", G2L["2"]);
+G2L["4"]["BorderSizePixel"] = 0;
+G2L["4"]["TextSize"] = 38;
+G2L["4"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4"]["Size"] = UDim2.new(0, 307, 0, 56);
+G2L["4"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["Text"] = [[Execute]];
+G2L["4"]["Name"] = [[Execute]];
+G2L["4"]["Position"] = UDim2.new(0.02158, 0, 0.83333, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.Execute.LocalScript
+G2L["5"] = Instance.new("LocalScript", G2L["4"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.Clear
+G2L["6"] = Instance.new("TextButton", G2L["2"]);
+G2L["6"]["BorderSizePixel"] = 0;
+G2L["6"]["TextSize"] = 38;
+G2L["6"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6"]["Size"] = UDim2.new(0, 307, 0, 56);
+G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["Text"] = [[Clear]];
+G2L["6"]["Name"] = [[Clear]];
+G2L["6"]["Position"] = UDim2.new(0.53957, 0, 0.83333, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.Clear.LocalScript
+G2L["7"] = Instance.new("LocalScript", G2L["6"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextBox
+G2L["8"] = Instance.new("TextBox", G2L["2"]);
+G2L["8"]["CursorPosition"] = -1;
+G2L["8"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["8"]["BorderSizePixel"] = 0;
+G2L["8"]["TextWrapped"] = true;
+G2L["8"]["TextSize"] = 25;
+G2L["8"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["8"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["8"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["8"]["Size"] = UDim2.new(0, 583, 0, 303);
+G2L["8"]["Position"] = UDim2.new(0.14245, 0, 0.03535, 0);
+G2L["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["Text"] = [[]];
+G2L["8"]["BackgroundTransparency"] = 0.45;
+
+
+-- StarterGui.ScreenGui.MainFrame.LocalScript
+G2L["9"] = Instance.new("LocalScript", G2L["2"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton
+G2L["a"] = Instance.new("TextButton", G2L["2"]);
+G2L["a"]["BorderSizePixel"] = 0;
+G2L["a"]["TextSize"] = 54;
+G2L["a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["a"]["Size"] = UDim2.new(0, 83, 0, 63);
+G2L["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["Text"] = [[IY]];
+G2L["a"]["Position"] = UDim2.new(0.01151, 0, 0.03535, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton.UICorner
+G2L["b"] = Instance.new("UICorner", G2L["a"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton.LocalScript
+G2L["c"] = Instance.new("LocalScript", G2L["a"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton
+G2L["d"] = Instance.new("TextButton", G2L["2"]);
+G2L["d"]["BorderSizePixel"] = 0;
+G2L["d"]["TextSize"] = 28;
+G2L["d"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["d"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["d"]["Size"] = UDim2.new(0, 83, 0, 63);
+G2L["d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["d"]["Text"] = [[Credits]];
+G2L["d"]["Position"] = UDim2.new(0.01151, 0, 0.58838, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton.UICorner
+G2L["e"] = Instance.new("UICorner", G2L["d"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton.LocalScript
+G2L["f"] = Instance.new("LocalScript", G2L["d"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton
+G2L["10"] = Instance.new("TextButton", G2L["2"]);
+G2L["10"]["TextWrapped"] = true;
+G2L["10"]["BorderSizePixel"] = 0;
+G2L["10"]["TextSize"] = 51;
+G2L["10"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["10"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["10"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["10"]["Size"] = UDim2.new(0, 83, 0, 63);
+G2L["10"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["10"]["Text"] = [[RCN]];
+G2L["10"]["Position"] = UDim2.new(0.01151, 0, 0.39899, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton.UICorner
+G2L["11"] = Instance.new("UICorner", G2L["10"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton.LocalScript
+G2L["12"] = Instance.new("LocalScript", G2L["10"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton
+G2L["13"] = Instance.new("TextButton", G2L["2"]);
+G2L["13"]["BorderSizePixel"] = 0;
+G2L["13"]["TextSize"] = 24;
+G2L["13"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["13"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["13"]["Size"] = UDim2.new(0, 83, 0, 63);
+G2L["13"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["Text"] = [[VITR GUI]];
+G2L["13"]["Position"] = UDim2.new(0.01151, 0, 0.21465, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton.UICorner
+G2L["14"] = Instance.new("UICorner", G2L["13"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TextButton.LocalScript
+G2L["15"] = Instance.new("LocalScript", G2L["13"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.TargetFrame
+G2L["16"] = Instance.new("Frame", G2L["2"]);
+G2L["16"]["Visible"] = false;
+G2L["16"]["BorderSizePixel"] = 0;
+G2L["16"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["16"]["Size"] = UDim2.new(0, 406, 0, 233);
+G2L["16"]["Position"] = UDim2.new(1.17986, 0, 0.38636, 0);
+G2L["16"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["16"]["Name"] = [[TargetFrame]];
+
+
+-- StarterGui.ScreenGui.MainFrame.TargetFrame.UIGradient
+G2L["17"] = Instance.new("UIGradient", G2L["16"]);
+G2L["17"]["Rotation"] = -60;
+G2L["17"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(0, 0, 0)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 255, 255))};
+
+
+-- StarterGui.ScreenGui.MainFrame.TargetFrame.ImageLabel
+G2L["18"] = Instance.new("ImageLabel", G2L["16"]);
+G2L["18"]["BorderSizePixel"] = 0;
+G2L["18"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- [ERROR] cannot convert ImageContent, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
+G2L["18"]["Image"] = [[rbxassetid://76566965429122]];
+G2L["18"]["Size"] = UDim2.new(0, 213, 0, 198);
+G2L["18"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["18"]["BackgroundTransparency"] = 1;
+G2L["18"]["Position"] = UDim2.new(0.23645, 0, -0.19742, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.TargetFrame.TextLabel
+G2L["19"] = Instance.new("TextLabel", G2L["16"]);
+G2L["19"]["BorderSizePixel"] = 0;
+G2L["19"]["TextSize"] = 28;
+G2L["19"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["19"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["19"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["19"]["BackgroundTransparency"] = 1;
+G2L["19"]["Size"] = UDim2.new(0, 226, 0, 66);
+G2L["19"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["19"]["Text"] = [[- Made by m00ng00p]];
+G2L["19"]["Position"] = UDim2.new(0.01724, 0, 0.61373, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.TargetFrame.TextLabel
+G2L["1a"] = Instance.new("TextLabel", G2L["16"]);
+G2L["1a"]["BorderSizePixel"] = 0;
+G2L["1a"]["TextSize"] = 28;
+G2L["1a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1a"]["BackgroundTransparency"] = 1;
+G2L["1a"]["Size"] = UDim2.new(0, 226, 0, 66);
+G2L["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["Text"] = [[01/09/2025]];
+G2L["1a"]["Position"] = UDim2.new(0.44335, 0, 0.61373, 0);
+
+
+-- StarterGui.ScreenGui.MainFrame.TargetFrame.LocalScript
+G2L["1b"] = Instance.new("LocalScript", G2L["16"]);
+
+
+
+-- StarterGui.ScreenGui.Frame
+G2L["1c"] = Instance.new("Frame", G2L["1"]);
+G2L["1c"]["BackgroundColor3"] = Color3.fromRGB(138, 20, 255);
+G2L["1c"]["Size"] = UDim2.new(0, 466, 0, 180);
+G2L["1c"]["Position"] = UDim2.new(0.34128, 0, 0.43602, 0);
+G2L["1c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.ScreenGui.Frame.TextBox
+G2L["1d"] = Instance.new("TextBox", G2L["1c"]);
+G2L["1d"]["CursorPosition"] = -1;
+G2L["1d"]["PlaceholderColor3"] = Color3.fromRGB(76, 22, 81);
+G2L["1d"]["BorderSizePixel"] = 0;
+G2L["1d"]["TextWrapped"] = true;
+G2L["1d"]["TextSize"] = 49;
+G2L["1d"]["TextColor3"] = Color3.fromRGB(141, 42, 169);
+G2L["1d"]["TextScaled"] = true;
+G2L["1d"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1d"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1d"]["PlaceholderText"] = [[PASSWORD]];
+G2L["1d"]["Size"] = UDim2.new(0, 355, 0, 50);
+G2L["1d"]["Position"] = UDim2.new(0.11803, 0, 0.22423, 0);
+G2L["1d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1d"]["Text"] = [[]];
+
+
+-- StarterGui.ScreenGui.Frame.TextBox.UICorner
+G2L["1e"] = Instance.new("UICorner", G2L["1d"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.LoginButton
+G2L["1f"] = Instance.new("TextButton", G2L["1c"]);
+G2L["1f"]["BorderSizePixel"] = 0;
+G2L["1f"]["TextSize"] = 35;
+G2L["1f"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1f"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1f"]["Size"] = UDim2.new(0, 144, 0, 35);
+G2L["1f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1f"]["Text"] = [[Confirm]];
+G2L["1f"]["Name"] = [[LoginButton]];
+G2L["1f"]["Position"] = UDim2.new(0.34335, 0, 0.62447, 0);
+
+
+-- StarterGui.ScreenGui.Frame.LoginButton.UICorner
+G2L["20"] = Instance.new("UICorner", G2L["1f"]);
+
+
+
+-- StarterGui.ScreenGui.Frame.LocalScript
+G2L["21"] = Instance.new("LocalScript", G2L["1c"]);
+
+
+
+-- StarterGui.ScreenGui.MainFrame.Execute.LocalScript
+local function C_5()
+local script = G2L["5"];
+	local StarterGui = game:GetService("StarterGui")
+	local executeBtn = script.Parent
+	local frame = executeBtn.Parent
+	local textBox = frame:WaitForChild("TextBox")
+	
+	local function notify(title, text)
+		StarterGui:SetCore("SendNotification", {
+			Title = title,
+			Text = text,
+			Duration = 3
+		})
+	end
+	
+	executeBtn.MouseButton1Click:Connect(function()
+		local code = textBox.Text
+		if code == "" then
+			notify("Executor", "No code to run!")
+			return
+		end
+	
+		-- ⚠️ loadstring works in Studio only if LoadStringEnabled is true
+		local success, err = pcall(function()
+			local func = loadstring(code)
+			if func then
+				func()
+			end
+		end)
+	
+		if success then
+			notify("Executor", "Code executed!")
+		else
+			notify("Executor", "Error: " .. tostring(err))
+		end
+	end)
+	
+end;
+task.spawn(C_5);
+-- StarterGui.ScreenGui.MainFrame.Clear.LocalScript
+local function C_7()
+local script = G2L["7"];
+	local StarterGui = game:GetService("StarterGui")
+	local clearBtn = script.Parent
+	local frame = clearBtn.Parent
+	local textBox = frame:WaitForChild("TextBox")
+	
+	local function notify(title, text)
+		StarterGui:SetCore("SendNotification", {
+			Title = title,
+			Text = text,
+			Duration = 3
+		})
+	end
+	
+	clearBtn.MouseButton1Click:Connect(function()
+		textBox.Text = ""
+		notify("Executor", "Textbox cleared!")
+	end)
+	
+end;
+task.spawn(C_7);
+-- StarterGui.ScreenGui.MainFrame.LocalScript
+local function C_9()
+local script = G2L["9"];
+	-- LocalScript inside your main Frame
+	local UserInputService = game:GetService("UserInputService")
+	local TweenService = game:GetService("TweenService")
+	
+	local frame = script.Parent
+	local dragging = false
+	local dragInput, dragStart, startPos
+	
+	-- Adjust speed for smoothness
+	local tweenInfo = TweenInfo.new(
+		0.15, -- time (lower = faster, higher = smoother)
+		Enum.EasingStyle.Quad,
+		Enum.EasingDirection.Out
+	)
+	
+	local function update(input)
+		local delta = input.Position - dragStart
+		local goal = UDim2.new(
+			startPos.X.Scale,
+			startPos.X.Offset + delta.X,
+			startPos.Y.Scale,
+			startPos.Y.Offset + delta.Y
+		)
+	
+		-- Tween the frame to new position
+		TweenService:Create(frame, tweenInfo, {Position = goal}):Play()
+	end
+	
+	frame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true
+			dragStart = input.Position
+			startPos = frame.Position
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	frame.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement then
+			dragInput = input
+		end
+	end)
+	
+	UserInputService.InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			update(input)
+		end
+	end)
+	
+end;
+task.spawn(C_9);
+-- StarterGui.ScreenGui.MainFrame.TextButton.LocalScript
+local function C_c()
+local script = G2L["c"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()"))()
+	
+	end)
+end;
+task.spawn(C_c);
+-- StarterGui.ScreenGui.MainFrame.TextButton.LocalScript
+local function C_f()
+local script = G2L["f"];
+	-- LocalScript inside the button
+	local TweenService = game:GetService("TweenService")
+	
+	local button = script.Parent
+	local frame = button.Parent:WaitForChild("TargetFrame")
+	
+	-- Make sure frame starts hidden
+	frame.Visible = false
+	frame.BackgroundTransparency = 1
+	
+	-- Tween settings
+	local tweenInfo = TweenInfo.new(0.4, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	
+	local function fadeIn()
+		frame.Visible = true
+		TweenService:Create(frame, tweenInfo, {BackgroundTransparency = 0}):Play()
+	end
+	
+	local function fadeOut()
+		local tween = TweenService:Create(frame, tweenInfo, {BackgroundTransparency = 1})
+		tween:Play()
+		tween.Completed:Connect(function()
+			frame.Visible = false
+		end)
+	end
+	
+	-- Toggle on button click
+	button.MouseButton1Click:Connect(function()
+		if frame.Visible then
+			fadeOut()
+		else
+			fadeIn()
+		end
+	end)
+	
+end;
+task.spawn(C_f);
+-- StarterGui.ScreenGui.MainFrame.TextButton.LocalScript
+local function C_12()
+local script = G2L["12"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet('https://raw.githubusercontent.com/naoBkkk/RCN-Legacy-themes/refs/heads/main/RCN%20S-E'))()
+	
+	end)
+end;
+task.spawn(C_12);
+-- StarterGui.ScreenGui.MainFrame.TextButton.LocalScript
+local function C_15()
+local script = G2L["15"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/naoBkkk/VITR-FINAL-0.4/refs/heads/main/VITR"))()
+	
+	end)
+end;
+task.spawn(C_15);
+-- StarterGui.ScreenGui.MainFrame.TargetFrame.LocalScript
+local function C_1b()
+local script = G2L["1b"];
+	script.Parent.Active = true
+	script.Parent.Draggable = true
+end;
+task.spawn(C_1b);
+-- StarterGui.ScreenGui.Frame.LocalScript
+local function C_21()
+local script = G2L["21"];
+	-- LocalScript inside your Login Frame
+	local TweenService = game:GetService("TweenService")
+	local StarterGui = game:GetService("StarterGui")
+	
+	local frame = script.Parent -- Login Frame
+	local textBox = frame:WaitForChild("TextBox") -- TextBox
+	local loginButton = frame:WaitForChild("LoginButton") -- Login Button
+	local targetFrame = frame.Parent:WaitForChild("MainFrame") -- Frame to unlock
+	
+	-- Password
+	local correctPassword = "VITHEBEST"
+	
+	-- Hide target frame at start
+	targetFrame.Visible = false
+	
+	-- Tween settings
+	local tweenInfo = TweenInfo.new(0.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	
+	-- Notification function
+	local function notify(title, text, duration)
+		StarterGui:SetCore("SendNotification", {
+			Title = title,
+			Text = text,
+			Duration = duration or 3
+		})
+	end
+	
+	loginButton.MouseButton1Click:Connect(function()
+		local input = textBox.Text
+	
+		if input == correctPassword then
+			-- ✅ Success
+			notify("Access Granted", "Welcome!", 3)
+	
+			-- Animate login frame out
+			local hideTween = TweenService:Create(frame, tweenInfo, {
+				BackgroundTransparency = 1,
+				Position = UDim2.new(frame.Position.X.Scale, frame.Position.X.Offset, 1.2, 0) -- slide down
+			})
+			hideTween:Play()
+			hideTween.Completed:Connect(function()
+				frame.Visible = false
+				-- Reset for next time
+				frame.BackgroundTransparency = 0
+			end)
+	
+			-- Show target frame with animation
+			targetFrame.Visible = true
+			targetFrame.BackgroundTransparency = 1
+			targetFrame.Position = UDim2.new(targetFrame.Position.X.Scale, targetFrame.Position.X.Offset, -1, 0) -- start above
+			local showTween = TweenService:Create(targetFrame, tweenInfo, {
+				BackgroundTransparency = 0,
+				Position = UDim2.new(targetFrame.Position.X.Scale, targetFrame.Position.X.Offset, 0, 0)
+			})
+			showTween:Play()
+		else
+			-- ❌ Failure
+			notify("Access Denied", "Wrong password!", 3)
+	
+			-- Shake animation
+			local originalPos = frame.Position
+			local shakeTween1 = TweenService:Create(frame, TweenInfo.new(0.1), {Position = originalPos + UDim2.new(0, 10, 0, 0)})
+			local shakeTween2 = TweenService:Create(frame, TweenInfo.new(0.1), {Position = originalPos + UDim2.new(0, -10, 0, 0)})
+			shakeTween1:Play()
+			shakeTween1.Completed:Connect(function()
+				shakeTween2:Play()
+			end)
+	
+			-- Reset textbox
+			textBox.Text = ""
+		end
+	end)
+	
+end;
+task.spawn(C_21);
+
+return G2L["1"], require;
